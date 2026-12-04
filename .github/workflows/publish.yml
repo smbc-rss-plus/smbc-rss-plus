@@ -17,7 +17,7 @@ jobs:
       contents: write
     runs-on: ubuntu-slim
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
     - name: Create and push empty commit to stub branch
@@ -38,7 +38,7 @@ jobs:
       artifact-id: ${{ steps.upload.outputs.artifact_id }}
       feed-sha256: ${{ steps.feed.outputs.sha256 }}
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v6
     - uses: actions/setup-python@v6
       with:
         python-version: '3.10'
